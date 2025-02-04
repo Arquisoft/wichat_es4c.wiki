@@ -1,0 +1,16 @@
+Reunión 2º Laboratorio.
+Fecha: 04/02/2025.
+***
+
+Participantes:
+* Miguel Gutierrez
+* Bruno Perez
+* Sergio García
+* Adrián Mahia
+* Andrés Carballo
+* 
+***
+Listado de Issues
+* Conseguir desplegar el proyecto.
+* Hacer resumen de paquetes y todo lo que hay en el proyecto para tener una estructura general.
+* Conseguir crear y conectar la base de datos de MongoDB.
