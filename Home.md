@@ -8,7 +8,6 @@ Participantes:
 * Sergio García
 * Adrián Mahia
 * Andrés Carballo
-* 
 ***
 Listado de Issues
 * Conseguir desplegar el proyecto.
