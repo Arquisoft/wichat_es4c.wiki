@@ -14,3 +14,4 @@ Despliegue en local de el programa.
 
 
 Listado de Issues:
+* [Conseguir desplegar el proyecto.](https://github.com/Arquisoft/wichat_es4c/issues/1)
