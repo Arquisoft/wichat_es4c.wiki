@@ -9,8 +9,8 @@ Participantes:
 
 ***
 Novedades: 
-Sergio García abandona el proyecto.
-Se ha implementado el servicio de preguntas funcional y cambios en la interfaz y organizacion
+* Sergio García abandona el proyecto.
+* Se ha implementado el servicio de preguntas funcional y cambios en la interfaz y organizacion
 
 ***
 
