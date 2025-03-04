@@ -26,4 +26,4 @@ Issues nuevos:
 * [Mejorar questionService añadiendo informacion a la BD](https://github.com/Arquisoft/wichat_es4c/issues/43)
 * [Terminar gestion e interfaz del perfil de usuario](https://github.com/Arquisoft/wichat_es4c/issues/40)
 * [Test SonarCloud](https://github.com/Arquisoft/wichat_es4c/issues/39)
-* [LLMService] (https://github.com/Arquisoft/wichat_es4c/issues/44)
+* [LLMService](https://github.com/Arquisoft/wichat_es4c/issues/44)
