@@ -1,4 +1,4 @@
-Reunión 5º Laboratorio. Fecha 25/02/2025.
+Reunión 5º Laboratorio. Fecha 04/03/2025.
 
 ***
 
@@ -26,3 +26,4 @@ Issues nuevos:
 * [Mejorar questionService añadiendo informacion a la BD](https://github.com/Arquisoft/wichat_es4c/issues/43)
 * [Terminar gestion e interfaz del perfil de usuario](https://github.com/Arquisoft/wichat_es4c/issues/40)
 * [Test SonarCloud](https://github.com/Arquisoft/wichat_es4c/issues/39)
+* [LLMService] (https://github.com/Arquisoft/wichat_es4c/issues/44)
