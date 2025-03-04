@@ -22,7 +22,7 @@ Trabajo en issues de la sesión anterior:
 ***
 
 Issues nuevos:
-[Despliegue en Azure](https://github.com/Arquisoft/wichat_es4c/issues/42)
-[Mejorar questionService añadiendo informacion a la BD](https://github.com/Arquisoft/wichat_es4c/issues/43)
-[Terminar gestion e interfaz del perfil de usuario](https://github.com/Arquisoft/wichat_es4c/issues/40)
-[Test SonarCloud](https://github.com/Arquisoft/wichat_es4c/issues/39)
+* [Despliegue en Azure](https://github.com/Arquisoft/wichat_es4c/issues/42)
+* [Mejorar questionService añadiendo informacion a la BD](https://github.com/Arquisoft/wichat_es4c/issues/43)
+* [Terminar gestion e interfaz del perfil de usuario](https://github.com/Arquisoft/wichat_es4c/issues/40)
+* [Test SonarCloud](https://github.com/Arquisoft/wichat_es4c/issues/39)
