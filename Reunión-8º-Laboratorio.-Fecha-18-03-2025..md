@@ -18,6 +18,6 @@ Trabajo en issues de la sesión anterior:
 ***
 
 Issues nuevos:
-[Nuevo requisito opcional - Permitir ajustar diferentes parámetros de juego](https://github.com/Arquisoft/wichat_es4c/issues/64)
-[Crear API usando Open API](https://github.com/Arquisoft/wichat_es4c/issues/63)
-[Mejorar el forntend de la aplicación para iterar mejor el wireframe](https://github.com/Arquisoft/wichat_es4c/issues/62)
+* [Nuevo requisito opcional - Permitir ajustar diferentes parámetros de juego](https://github.com/Arquisoft/wichat_es4c/issues/64)
+* [Crear API usando Open API](https://github.com/Arquisoft/wichat_es4c/issues/63)
+* [Mejorar el forntend de la aplicación para iterar mejor el wireframe](https://github.com/Arquisoft/wichat_es4c/issues/62)
