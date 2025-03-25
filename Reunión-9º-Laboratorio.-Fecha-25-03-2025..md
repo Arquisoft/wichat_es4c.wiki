@@ -29,9 +29,9 @@ Trabajo en issues de sesiones anteriores:
 ***
 
 Pull Requests hechas:
-[Multiples tipos de preguntas](https://github.com/Arquisoft/wichat_es4c/pull/68)
-[Colores en el Front-End](https://github.com/Arquisoft/wichat_es4c/pull/71)
-[Añadidas mejoras en el LLM](https://github.com/Arquisoft/wichat_es4c/pull/72)
+* [Multiples tipos de preguntas](https://github.com/Arquisoft/wichat_es4c/pull/68)
+* [Colores en el Front-End](https://github.com/Arquisoft/wichat_es4c/pull/71)
+* [Añadidas mejoras en el LLM](https://github.com/Arquisoft/wichat_es4c/pull/72)
 ***
 
 Issues nuevos:
