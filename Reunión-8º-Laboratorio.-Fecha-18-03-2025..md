@@ -1,4 +1,4 @@
-Reunión 8º Laboratorio. Fecha 11/03/2025.
+Reunión 8º Laboratorio. Fecha 18/03/2025.
 
 ***
 
