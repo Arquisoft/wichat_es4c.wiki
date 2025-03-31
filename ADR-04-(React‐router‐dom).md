@@ -1,4 +1,4 @@
-# ADR 02: React Router DOM
+# ADR 04: React Router DOM
 
 ## Decision
 We decided to use `react-router-dom` because it provides a simple and efficient way to manage client-side routing in our application.
