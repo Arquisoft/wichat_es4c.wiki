@@ -3,6 +3,9 @@
 ## Decision
 We decided to use `react-router-dom` because it provides a simple and efficient way to manage client-side routing in our application.
 
+## Status
+Accepted
+
 ## Consequences
 - Enables declarative routing, making navigation within the app more intuitive.
 - Ensures smooth transitions between views without requiring full page reloads.
