@@ -2,6 +2,9 @@
 ## Decision
 We have decided to use Docker to simplify the building, packaging, distribution, and execution of our application.
 
+## Status
+Accepted
+
 ## Consequences
 Docker ensures a consistent development environment for the project. It allows us to work with standardized versions without requiring additional software installations and streamlines automated deployment.
 
