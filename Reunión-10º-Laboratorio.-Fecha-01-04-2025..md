@@ -32,7 +32,6 @@ Pull Requests hechas:
 * [Upgraded question generation and game, more tests added](https://github.com/Arquisoft/wichat_es4c/pull/77)
 * [Updated documentation](https://github.com/Arquisoft/wichat_es4c/pull/79)
 * [More tests for coverage and fixed a countdown bug](https://github.com/Arquisoft/wichat_es4c/pull/80)
-* 
 
 ***
 
