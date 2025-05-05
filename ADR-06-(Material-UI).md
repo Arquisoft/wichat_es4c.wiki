@@ -6,12 +6,12 @@ Our application requires a comprehensive, consistent, and accessible User Interf
 Accepted
 
 ## Alternatives Considered
-* Tailwind CSS: A utility-first CSS framework. Offers maximum flexibility for custom designs but requires building components from scratch or integrating with headless UI libraries. Steeper learning curve initially for component building compared to pre-styled libraries. Potentially smaller bundle sizes if purged correctly.
-* Bootstrap (React): A long-standing UI framework with mature React implementations (e.g., React-Bootstrap, Reactstrap). Very stable and widely known, but potentially less modern in default appearance compared to MUI.
+* **Tailwind CSS:** A utility-first CSS framework. Offers maximum flexibility for custom designs but requires building components from scratch or integrating with headless UI libraries. Steeper learning curve initially for component building compared to pre-styled libraries. Potentially smaller bundle sizes if purged correctly.
+* **Bootstrap (React):** A long-standing UI framework with mature React implementations (e.g., React-Bootstrap, Reactstrap). Very stable and widely known, but potentially less modern in default appearance compared to MUI.
 
 ## Risks
-* Over-Customization Complexity: Deeply customizing MUI components might negate some benefits and introduce maintenance challenges.
-* Performance: Improper use (e.g., importing entire library modules, inefficient component composition) could lead to performance bottlenecks or large bundle sizes. Careful component importing and performance profiling are necessary.
+* **Over-Customization Complexity:** Deeply customizing MUI components might negate some benefits and introduce maintenance challenges.
+* **Performance:** Improper use (e.g., importing entire library modules, inefficient component composition) could lead to performance bottlenecks or large bundle sizes. Careful component importing and performance profiling are necessary.
 
 ## Consequences
 * Accelerated development speed due to a wide range of ready-to-use components (buttons, inputs, modals, data grids, etc.).
